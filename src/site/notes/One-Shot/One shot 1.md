@@ -55,7 +55,7 @@ Chaque personnage est une personne importante du monde. Voici quelques idées de
 - Un membre émérite du [[Les Guildes/Collège de Magie\|Collège de Magie]]
 - Un des petits-enfants d'un des 3 [[Les Dieux/Dieux des Phares/Dieux des Phares\|Dieux des Phares]]
 - Un héro local parmi les populations [[Les Ascendances/Tripkee\|Tripkee]] ou [[Les Ascendances/Athamaru\|Athamaru]]
-- [[Les Dieux/Dieux des Phares/Agenor\|Agenor]], lui-même
+- [[Les Dieux/Dieux des Phares/Agenor\|Agenor]], lui-même, soyons fous !
 
 Vous pouvez utiliser le [[Les Règles/Formulaire création de perso\|Formulaire création de perso]] pour préparer votre concept de personnage.
 ### Ascendances
