@@ -8,7 +8,7 @@
 Fait partie du dossier [[Fantaisie Draconique\|Fantaisie Draconique]]
 
 -------
-Les PNJs sont listés ici, soit par [[Les Guildes/Guildes\|Guildes]], soit pas [[Les Pays/Pays\|Pays]] :
+Les PNJs sont listés ici, soit par [[Les Guildes/Guildes\|Guildes]], soit pas [[Les Pays/Monde\|Monde]] :
 
 Par [[Les Guildes/Guildes\|Guildes]] :
 - Les [[Les Guildes/Aînés\|Aînés]]
@@ -18,6 +18,6 @@ Par [[Les Guildes/Guildes\|Guildes]] :
 - Les [[Les PNJs/Membre de l Eglise/Grands-Maîtres\|Grands-Maîtres]] de l'[[Les Guildes/Église des Dragons\|Église des Dragons]]
 - Les [[Les PNJs/Membre du Vieux Culte/Hauts-Prêtres\|Hauts-Prêtres]] du [[Les Guildes/Vieux Culte\|Vieux Culte]]
 
-Par [[Les Pays/Pays\|Pays]] :
+Par [[Les Pays/Monde\|Monde]] :
 - [[Les PNJs/Dra’Jiradh\|Dra’Jiradh]]
-- [[Quats’Oler\|Quats’Oler]]
+- [[Les PNJs/Quats’Oler\|Quats’Oler]]

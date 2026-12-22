@@ -26,4 +26,4 @@ Les [[Les Guildes/Bannisseurs\|Bannisseurs]]
 ### Rang
 Un des [[Les PNJs/Membres des Bannisseurs/Généraux\|Généraux]]
 ### Rôle dans la Guilde
-Catil est en charge de toutes les opérations hors de la [[Les Pays/Brume\|Brume]]. Parmis ses responsabilités, on peut noter : l'organisation de traques de monstres, la gestion des troupes en stationnement dans les villes, la diplomatie avec les autres [[Les Guildes/Guildes\|Guildes]], ainsi que le recrutement. 
+Catil est en charge de toutes les opérations hors de la [[Les Pays/Autres dimensions/Brume\|Brume]]. Parmis ses responsabilités, on peut noter : l'organisation de traques de monstres, la gestion des troupes en stationnement dans les villes, la diplomatie avec les autres [[Les Guildes/Guildes\|Guildes]], ainsi que le recrutement. 

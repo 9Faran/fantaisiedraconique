@@ -26,7 +26,7 @@ Les [[Les Guildes/Chevaliers Chocobo\|Chevaliers Chocobo]]
 ### Rang
 Chevaleresse-Capitaine des [[Les Guildes/Chevaliers Chocobo\|Chevaliers Chocobo]]
 ### Rôle dans la Guilde
-La Capitaine-Chevaleresse est en charge de coordonner les efforts des Lieutenants et des chevaliers à travers toutes les terres hors de la [[Les Pays/Brume\|Brume]]. C'est elle qui ordonne les déplacements de la guilde ou ordonne une quête pour un détachement de quelques chevaliers ou d'un lieutenant.
+La Capitaine-Chevaleresse est en charge de coordonner les efforts des Lieutenants et des chevaliers à travers toutes les terres hors de la [[Les Pays/Autres dimensions/Brume\|Brume]]. C'est elle qui ordonne les déplacements de la guilde ou ordonne une quête pour un détachement de quelques chevaliers ou d'un lieutenant.
 Théoriquement, toute écurie de [[Les Créatures/Chocobos\|Chocobos]] est sous sa protection.
 
 ![Lucile.png](/img/user/_Images/_PNJs/Lucile.png)

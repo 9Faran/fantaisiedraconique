@@ -5,13 +5,13 @@
 # Lisière de la Brume
 ---
 #country 
-Fait partie du dossier [[Les Pays/Pays\|Pays]]
+Fait partie du dossier [[Les Pays/Monde\|Monde]]
 
 -------
 ## Histoire
-La Lisière de la [[Les Pays/Brume\|Brume]] désigne un territoire au nord du [[Les Pays/Borée/Fort du Vigilant\|Fort du Vigilant]]. Cette région est parcouru de lumières en provenances des phares et des dragons, mais aussi d'épais nuages de [[Les Pays/Brume\|Brume]].
+La Lisière de la [[Les Pays/Autres dimensions/Brume\|Brume]] désigne un territoire au nord du [[Les Pays/Borée/Fort du Vigilant\|Fort du Vigilant]]. Cette région est parcouru de lumières en provenances des phares et des dragons, mais aussi d'épais nuages de [[Les Pays/Autres dimensions/Brume\|Brume]].
 ## Héritages
-Les héritages présents dans la [[Les Pays/Brume\|Brume]] sont :
+Les héritages présents dans la [[Les Pays/Autres dimensions/Brume\|Brume]] sont :
 - Inconnus
 - Des monstres
 - Les troupes des [[Les Guildes/Bannisseurs\|Bannisseurs]] stationnées

@@ -19,7 +19,7 @@ Chaque joueur et joueuse commence la partie avec 1 Point de Héros chacun.
 Les joueurs et joueuses peuvent gagner des Points de Héros de différentes manières :
 - En faisant le résumé de la session précédente
 - En effectuant une action héroïque (sur appréciation du MJ)
-- En résolvant une énigme
+- En résolvant une énigme (sur appréciation du MJ)
 
 Des possibilités supplémentaires sont :
 - En subissant un effet critique d'une action adverse

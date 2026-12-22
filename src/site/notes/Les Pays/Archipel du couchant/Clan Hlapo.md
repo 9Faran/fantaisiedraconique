@@ -9,7 +9,7 @@ Fait partie du dossier [[Les Pays/Archipel du couchant/Archipel du couchant\|Arc
 
 -------
 ## Description
-Clan [[Les Ascendances/Tripkee\|Tripkee]] de l'[[Les Pays/Archipel du couchant/Archipel du couchant\|Archipel du couchant]].
+Plus grand clan [[Les Ascendances/Tripkee\|Tripkee]] de l'[[Les Pays/Archipel du couchant/Archipel du couchant\|Archipel du couchant]], dirigé par le fameux [[Les PNJs/Quats’Oler\|Quats’Oler]].
 ## Lieux importants
 
 ## Architecture
@@ -19,4 +19,4 @@ Un chemin relie le clan jusqu'à la ville de [[Les Pays/Archipel du couchant/Aec
 ## Population
 Plus de mille habitants
 ## Habitants
-- [[Quats’Oler\|Quats’Oler]]
+- [[Les PNJs/Quats’Oler\|Quats’Oler]]

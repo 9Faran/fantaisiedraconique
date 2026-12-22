@@ -14,7 +14,7 @@ Il a réuni des "serviteurs" au sein d'une guilde secrète, baptisé les "Aeons"
 ### Nature et Objectifs
 Les Aeons sont visités par le [[Les Dieux/Dieux autres/Rêveur\|Rêveur]]. Celui-ci leur demande des nouvelles du monde, les conseille sur leurs prochaines actions, et, en de rares occasions, leurs donnent des ordres.
 ### Organisation
-Aucune connue des mortels. Tout s’opère depuis le [[Les Pays/Rêve\|Rêve]].
+Aucune connue des mortels. Tout s’opère depuis le [[Les Pays/Autres dimensions/Rêve\|Rêve]].
 ### Adhésion
 Les Aeons sont choisis par le [[Les Dieux/Dieux autres/Rêveur\|Rêveur]].
 ### Rang

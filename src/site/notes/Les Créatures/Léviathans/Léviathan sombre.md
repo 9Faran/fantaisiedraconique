@@ -11,7 +11,7 @@ Fait partie du dossier [[Les Créatures/Créatures\|Créatures]]
 ## Description
 Un des [[Les Créatures/Léviathans/Léviathans\|Léviathans]], gigantesque créature au service du [[Les Dieux/Dieux ennemis/Ténébreux\|Ténébreux]]. Sa forme et sa peau rappelle vaguement celle d'un cétacé. Sa peau est sombre, mais ses bords sont bleus presque brillant.
 ## Habitat
-Natif de la [[Les Pays/Brume\|Brume]]. Il se déplace en milieu marin, mais est aussi capable de voler (sa vitesse de vol est relativement très faible par rapport à sa vitesse de nage)
+Natif de la [[Les Pays/Autres dimensions/Brume\|Brume]]. Il se déplace en milieu marin, mais est aussi capable de voler (sa vitesse de vol est relativement très faible par rapport à sa vitesse de nage)
 ## Pouvoirs
 Ces pouvoirs semblent similaire à ceux des autres [[Les Créatures/Léviathans/Léviathans\|Léviathans]].
 ## Histoire

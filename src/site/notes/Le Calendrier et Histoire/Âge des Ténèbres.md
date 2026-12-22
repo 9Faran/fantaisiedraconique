@@ -5,7 +5,7 @@
 # Âge des Ténèbres
 ---
 #Lore 
-Fait partie du dossier [[Le Calendrier et Histoire/Calendrier\|Calendrier]]
+Fait partie du dossier [[Le Calendrier et Histoire/L'histoire du monde\|L'histoire du monde]]
 
 -------
 ## Description

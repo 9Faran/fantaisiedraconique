@@ -5,7 +5,7 @@
 # Ay'Rion
 ---
 #country 
-Fait partie du dossier [[Les Pays/Pays\|Pays]]
+Fait partie du dossier [[Les Pays/Monde\|Monde]]
 
 -------
 ## Histoire

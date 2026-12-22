@@ -21,7 +21,7 @@ Les Tripkees sont de fervents adorateurs des [[Les Dieux/Dieux des Phares/Dieux 
 - Construire sans respecter la nature
 - Mettre en danger sa communauté
 ## Personnalités influentes
-Un Tripkee nommé [[Quats’Oler\|Quats’Oler]], le chef du clan [[Les Pays/Archipel du couchant/Clan Hlapo\|Clan Hlapo]], fait figure d’autorité. Lorsqu’il s’agit de prendre des décisions, les autres clans (peu importe leurs héritages) le suivent.
+Un Tripkee nommé [[Les PNJs/Quats’Oler\|Quats’Oler]], le chef du clan [[Les Pays/Archipel du couchant/Clan Hlapo\|Clan Hlapo]], fait figure d’autorité. Lorsqu’il s’agit de prendre des décisions, les autres clans (peu importe leurs héritages) le suivent.
 ## Langage
 Les Tripkee parlent le Thalassic, comme les [[Les Ascendances/Athamaru\|Athamaru]]s.
 ## Tenues spécifiques

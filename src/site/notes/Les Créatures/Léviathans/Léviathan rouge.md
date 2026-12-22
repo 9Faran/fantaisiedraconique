@@ -11,7 +11,7 @@ Fait partie du dossier [[Les Créatures/Créatures\|Créatures]]
 ## Description
 Un des [[Les Créatures/Léviathans/Léviathans\|Léviathans]], gigantesque créature au service du [[Les Dieux/Dieux ennemis/Ténébreux\|Ténébreux]]. Sa forme et sa peau rappelle vaguement celle d'un insecte. La chitine le recouvrant est de couleur rouge.
 ## Habitat
-Natif de la [[Les Pays/Brume\|Brume]]. Il se déplace en milieu marin. Plus d'observations sont nécessaires.
+Natif de la [[Les Pays/Autres dimensions/Brume\|Brume]]. Il se déplace en milieu marin. Plus d'observations sont nécessaires.
 ## Pouvoirs
 Ces pouvoirs semblent similaire à ceux des autres [[Les Créatures/Léviathans/Léviathans\|Léviathans]].
 ## Histoire

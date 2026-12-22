@@ -5,7 +5,7 @@
 # Archipel du couchant
 ---
 #country 
-Fait partie du dossier [[Les Pays/Pays\|Pays]]
+Fait partie du dossier [[Les Pays/Monde\|Monde]]
 
 -------
 ## Histoire
@@ -20,7 +20,7 @@ Les héritages présents dans l’archipel du couchant sont :
 De nombreuses ruines submergées.
 ## Personnalités influentes
 [[Les Dieux/Dieux des Phares/Agenor\|Agenor]] est un dieu très respecté, puisque un citoyen de ce pays.
-Un Tripkee nommé [[Quats’Oler\|Quats’Oler]], le chef du clan [[Les Pays/Archipel du couchant/Clan Hlapo\|Clan Hlapo]], fait figure d’autorité. Lorsqu’il s’agit de prendre des décisions, les autres clans (peu importe leurs héritages) le suivent.
+Un Tripkee nommé [[Les PNJs/Quats’Oler\|Quats’Oler]], le chef du clan [[Les Pays/Archipel du couchant/Clan Hlapo\|Clan Hlapo]], fait figure d’autorité. Lorsqu’il s’agit de prendre des décisions, les autres clans (peu importe leurs héritages) le suivent.
 ## Langage
 Les langues parlées sont le Thalassic et le Commun.
 ## Coutumes
@@ -33,5 +33,8 @@ Les habitants de l’archipel aiment porter des vêtements pratiques et serrés,
 - [[Les Pays/Archipel du couchant/Clan Hlapo\|Clan Hlapo]]
 - [[Les Pays/Archipel du couchant/Clan Mhrugi\|Clan Mhrugi]]
 - [[Les Pays/Archipel du couchant/Clan Mun\|Clan Mun]]
+- [[Les Pays/Archipel du couchant/île de Rezard\|île de Rezard]]
+- [[Les Pays/Archipel du couchant/île de Nhraga\|île de Nhraga]]
+- [[Les Pays/Archipel du couchant/Phare de Agenor\|Phare de Agenor]]
 
 ![Archipel du couchant.png](/img/user/_Images/_Pays/Archipel%20du%20couchant.png)

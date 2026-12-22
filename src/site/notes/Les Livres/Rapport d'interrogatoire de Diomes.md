@@ -24,7 +24,7 @@ D : "Vous aussi, vous avez lu la [[Les Livres/Prophétie du Soleil\|Prophétie d
 ### Question 3 : Et comment vous comptiez vous y prendre ?
 D : "Le [[Les Dieux/Dieux autres/Soleil\|Soleil]] a accepté de me confier son arme. Le sabre que vous m'avez pris. Avec, je comptais rallier les [[Les Guildes/Guilde secrète/Fidèles du Soleil\|Fidèles du Soleil]] pour attaquer des représentants de l'[[Les Guildes/Église des Dragons\|Église des Dragons]], juste après la finale. Notre objectif allait être de tuer un maximum de vénérateur des [[Les Dieux/Dieux-Dragons/Dieux-Dragons\|Dieux-Dragons]] : Des moines, et pourquoi pas des maîtres. Puis, nous allions nous enfuir, par la mer, un navire allait être préparé pour ceci."
 ### Question 4 : Parlez-nous de l'arme du Soleil
-D : "Il s'agit d'une relique. L'arme que Quintis Ignus portait lors de sa guerre contre la [[Les Pays/Brume\|Brume]], avant de devenir le [[Les Dieux/Dieux autres/Soleil\|Soleil]]. Cette arme est invocable via un rituel, que nous avons menés. Elle doit nous offrir la force et le courage. Et..."
+D : "Il s'agit d'une relique. L'arme que Quintis Ignus portait lors de sa guerre contre la [[Les Pays/Autres dimensions/Brume\|Brume]], avant de devenir le [[Les Dieux/Dieux autres/Soleil\|Soleil]]. Cette arme est invocable via un rituel, que nous avons menés. Elle doit nous offrir la force et le courage. Et..."
 Erigeron : "Continuez. N'omettez aucun détail."
 D: "Entre les mains du [[Soleil réincarné\|Soleil réincarné]], cette arme lui permettra de recouvrer une partie de ses pouvoirs."
 ### Question 5 : Parlez-nous du retour du Soleil

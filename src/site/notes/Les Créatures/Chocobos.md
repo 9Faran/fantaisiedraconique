@@ -19,7 +19,7 @@ Les chocobos communs, de couleur jaune, ont la possibilité de pouvoir planer su
 ### Chocobo des montagnes
 Les chocobos des montagnes, de couleur vert, sont particulièrement adapté pour les terrains difficiles, comme les montagnes et les terrains rocheux. On les retrouve à [[Les Pays/Kimar/Kimar\|Kimar]] dans les montagnes des [[Les Pays/Kimar/Dents Blanches\|Dents Blanches]].
 ### Chocobo des rivières
-Les Chocobos des rivières, de couleur bleu, peuvent se déplacer sans difficulté dans les eaux peu profondes. Ils sont présent au sud de [[Les Pays/Kimar/Kimar\|Kimar]]
+Les Chocobos des rivières, de couleur bleu, peuvent se déplacer sans difficulté dans les eaux peu profondes. Ils sont présent au sud de [[Les Pays/Kimar/Kimar\|Kimar]].
 ### Chocobo des neiges
 Les Chocobos des neiges, de couleur blanche, ont un plumage particulièrement épais, adaptés au nord de [[Les Pays/Kimar/Kimar\|Kimar]] et à la [[Les Pays/Borée/Borée\|Borée]].
 ### Chocobo noir

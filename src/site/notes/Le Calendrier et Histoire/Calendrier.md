@@ -8,15 +8,6 @@
 Fait partie du dossier [[Fantaisie Draconique\|Fantaisie Draconique]]
 
 -------
-## Les âges
-L'histoire est séparée en plusieurs âges. Dans l'ordre chronologique, ceux-ci sont :
-- L'[[Le Calendrier et Histoire/Âge des Étoiles\|Âge des Étoiles]]
-- L'[[Le Calendrier et Histoire/Âge des Ténèbres\|Âge des Ténèbres]]
-- L'[[Le Calendrier et Histoire/Âge du Feu\|Âge du Feu]]
-- L'[[Le Calendrier et Histoire/Âge des Phares\|Âge des Phares]]
-- L'[[Le Calendrier et Histoire/Âge du Soleil\|Âge du Soleil]]
-- L'[[Le Calendrier et Histoire/Âge des Dragons\|Âge des Dragons]]
-- L'[[Le Calendrier et Histoire/Âge de la Lune\|Âge de la Lune]]
 ## Les années
 
 ### Notation selon l’[[Les Guildes/Église des Dragons\|Église des Dragons]]
@@ -52,14 +43,14 @@ Chaque saison est composée de 3 mois durant chacun 30 jours. Certains noms ont 
 - Brise-froide
 - [[Les Dieux/Dieux de la Mort/Demas\|Demas]]
 - Givre-glace
-### La félicité
-La félicité correspond à une période de 5 jours entre l’hiver et le printemps. Chacun des jours a reçu le nom d’une des [[Les Dieux/Étoiles/Étoiles\|Étoiles]]. Ce sont parmi les rares noms de ces héros qui ont survécu.
+### La Félicitée
+La Félicitée correspond à une période de 5 jours entre l’hiver et le printemps. Chacun des jours a reçu le nom d’une des [[Les Dieux/Étoiles/Étoiles\|Étoiles]]. Ce sont parmi les rares noms de ces héros qui ont survécu.
 - [[Les Dieux/Étoiles/Céciel\|Céciel]]
 - [[Les Dieux/Étoiles/Oriel\|Oriel]]
 - [[Les Dieux/Étoiles/Karael\|Karael]]
 - [[Les Dieux/Étoiles/Muriel\|Muriel]]
 - [[Les Dieux/Étoiles/Saraphel\|Saraphel]]
-La félicité correspond généralement à une période de fête marquant la fin des jours froids et le début d’une nouvelle période chaude
+La Félicitée correspond généralement à une période de fête marquant la fin des jours froids et le début d’une nouvelle période chaude
 ## Les semaines
 Chaque mois comporte 30 jours divisés en 6 semaines de 5 jours. 4 jours sont destinés au travail et le 5ème au repos.
 ## Les jours
