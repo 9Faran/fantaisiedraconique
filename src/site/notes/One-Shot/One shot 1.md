@@ -22,7 +22,7 @@ Mais alors que l'ombre des [[Les Créatures/Léviathans/Léviathans\|Léviathans
 ### Carte
 ![Final Fantasy (Agenor).jpg](/img/user/_Images/Final%20Fantasy%20(Agenor).jpg)
 ### Les Guildes
-Les [[Les Guildes/Guildes\|guildes]] activent sont :
+Les [[Les Guildes/Guildes\|guildes]] actives sont :
 - Les [[Les Guildes/Ancienne Guilde/Porte-Flammes\|Porte-Flammes]]
 - Les [[Les Guildes/Chevaliers Chocobo\|Chevaliers Chocobo]]
 - Le [[Les Guildes/Collège de Magie\|Collège de Magie]]
